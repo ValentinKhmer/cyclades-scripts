@@ -1,0 +1,1 @@
+alert("Nombre d'aménagements : " + $("#div-tree-mesureHandicapSelectionnees > ul li").length);
